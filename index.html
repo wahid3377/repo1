@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#about" class="logo" id="navName">Portfolio</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#hobbies">Hobbies</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="hero">
+      <span class="badge" id="branch"></span>
+      <h1 id="heroName"></h1>
+      <p class="bio" id="bio"></p>
+      <div class="buttons">
+        <a href="#projects" class="btn btn-solid">See my projects</a>
+        <a href="#hobbies" class="btn btn-outline">My hobbies</a>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills &amp; Tools</h2>
+      <div class="pills" id="skillsList"></div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid" id="projectsList"></div>
+    </section>
+
+    <section id="hobbies">
+      <h2>Hobbies &amp; Interests</h2>
+      <div class="grid hobby-grid" id="hobbiesList"></div>
+      <div class="add-row">
+        <input type="text" id="hobbyInput" placeholder="Type a hobby, e.g. 🎸 Guitar">
+        <button class="btn btn-solid" id="addHobbyBtn">+ Add Hobby</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p id="footerName"></p>
+    <p><a id="githubLink" target="_blank" rel="noopener">GitHub</a> · <a id="linkedinLink" target="_blank" rel="noopener">LinkedIn</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
